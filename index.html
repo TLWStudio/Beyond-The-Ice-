@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beyond The Ice</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:Georgia,serif;color:#eaf6ff;background:linear-gradient(180deg,#04121f 0%,#0a2a44 55%,#bfe6ff 130%);overflow:hidden;text-align:center;padding:24px}
+.flake{position:absolute;top:-10px;color:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+main{position:relative;z-index:1}
+h1{font-size:clamp(2.6rem,9vw,6rem);letter-spacing:.08em;text-transform:uppercase;text-shadow:0 0 30px rgba(140,220,255,.8)}
+p{margin-top:18px;font-size:clamp(1rem,3vw,1.35rem);color:#cfeeff}
+.line{width:120px;height:2px;background:#9fdcff;margin:28px auto;box-shadow:0 0 18px #9fdcff}
+</style>
+</head>
+<body>
+<main>
+<h1>Beyond The Ice</h1>
+<div class="line"></div>
+<p>Beyond The Ice Studio — en cours de développement.</p>
+<p>Quelque chose se prépare, au-delà de la glace… ❄️</p>
+</main>
+<script>
+for(let i=0;i<70;i++){const s=document.createElement('span');s.className='flake';s.textContent='❄';s.style.left=Math.random()*100+'vw';s.style.fontSize=(8+Math.random()*16)+'px';s.style.animationDuration=(6+Math.random()*8)+'s';s.style.animationDelay=(-Math.random()*10)+'s';document.body.appendChild(s);}
+</script>
+</body>
+</html>
